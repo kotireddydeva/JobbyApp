@@ -1,0 +1,13 @@
+.similar-job-card {
+  width: 30%;
+  background-color: #202020;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .similar-job-card {
+    width: 100%;
+  }
+}

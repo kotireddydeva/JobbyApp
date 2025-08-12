@@ -1,0 +1,64 @@
+.job-details-container {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.job-details {
+  width: 100%;
+  background-color: #202020;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+.skills-container {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.skill-details {
+  display: flex;
+  gap: 20px;
+  width: 30%;
+}
+.skill-img {
+  height: 50px;
+}
+.life-at-company {
+  display: flex;
+}
+.life-at-company-text {
+  width: 50%;
+}
+.life-at-company-img {
+  width: 50%;
+}
+.job-description-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.website-link {
+  text-decoration: none;
+  color: #b6c5ff;
+}
+.similar-list {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .life-at-company {
+    flex-direction: column;
+  }
+  .life-at-company-text {
+    width: 100%;
+  }
+  .life-at-company-img {
+    width: 100%;
+  }
+}

@@ -1,0 +1,43 @@
+.login-page {
+  margin: auto;
+  min-height: 100vh;
+  background-color: #202020;
+  max-width: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 40px;
+  background-color: #272727;
+  border-radius: 10px;
+}
+.app-container {
+  background-color: #121212;
+}
+.form-headings {
+  color: #ffffff;
+}
+.input-field {
+  background-color: transparent;
+  border: 1px solid #b6c5ff;
+  color: #ffffff;
+  padding: 5px;
+  border-radius: 5px;
+}
+.submit-button {
+  background-color: #4f46e5;
+  outline: none;
+  border: none;
+  color: #ffffff;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.error-message {
+  color: #ff0b37;
+  font-size: 10px;
+}

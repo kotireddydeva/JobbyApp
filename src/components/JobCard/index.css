@@ -1,0 +1,43 @@
+.job-card {
+  width: 700px;
+  background-color: #202020;
+  padding: 20px;
+  border-radius: 10px;
+}
+.job-logo-img {
+  height: 100px;
+}
+.job-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.jobs-other-details {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+.jobs-other-details > :nth-child(3) {
+  margin-left: auto;
+}
+.icon-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.rating-icon {
+  color: #fbbf24;
+}
+.jobs-description {
+  font-weight: bold;
+}
+.job-card-link {
+  text-decoration: none;
+  color: #ffffff;
+}
+@media (max-width: 768px) {
+  .job-card {
+    width: 100%;
+  }
+}
